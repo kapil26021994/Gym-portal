@@ -60,8 +60,8 @@ function AnimatedStat({ icon: Icon, value, suffix, label }) {
 export default function Hero() {
   return (
     <section id="home" className="relative min-h-screen flex items-center overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(255,107,0,0.15)_0%,_transparent_70%)]" />
-      <div className="absolute inset-0 bg-gradient-to-b from-gym-black/30 via-gym-black/50 to-gym-black" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(255,107,0,0.15)_0%,_transparent_70%)]" aria-hidden="true" />
+      <div className="absolute inset-0 bg-gradient-to-b from-gym-black/30 via-gym-black/50 to-gym-black" aria-hidden="true" />
 
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40"
@@ -115,7 +115,7 @@ export default function Hero() {
               <div className="w-80 h-80 mx-auto rounded-full bg-gradient-to-br from-gym-orange/20 to-transparent blur-3xl absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
               <img
                 src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=2070&auto=format&fit=crop"
-                alt="Fitness training"
+                alt="Member training at Sunrise Gymnesium fitness center in Indore"
                 className="relative rounded-2xl shadow-2xl shadow-gym-orange/10"
                 loading="lazy"
               />

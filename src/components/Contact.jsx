@@ -5,10 +5,18 @@ export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' })
   const [submitted, setSubmitted] = useState(false)
 
+  const sanitize = (str) => str.replace(/<[^>]*>/g, '').trim()
+
+  const handleChange = (field) => (e) => {
+    setForm({ ...form, [field]: sanitize(e.target.value) })
+  }
+
   const handleSubmit = (e) => {
     e.preventDefault()
+    if (!form.name || !form.email || !form.message) return
     setSubmitted(true)
     setTimeout(() => setSubmitted(false), 3000)
+    setForm({ name: '', email: '', phone: '', message: '' })
   }
 
   return (
@@ -92,23 +100,25 @@ export default function Contact() {
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-sm font-medium text-gray-300 mb-2">Full Name</label>
-                  <input
-                    type="text"
-                    required
-                    value={form.name}
-                    onChange={(e) => setForm({ ...form, name: e.target.value })}
-                    placeholder="Your name"
-                    className="w-full px-4 py-3 rounded-xl bg-gym-black border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-gym-orange/50 focus:ring-1 focus:ring-gym-orange/30 transition-all"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-2">Email</label>
-                  <input
-                    type="email"
-                    required
-                    value={form.email}
-                    onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    placeholder="your@email.com"
+                    <input
+                      type="text"
+                      required
+                      maxLength={100}
+                      value={form.name}
+                      onChange={handleChange('name')}
+                      placeholder="Your name"
+                      className="w-full px-4 py-3 rounded-xl bg-gym-black border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-gym-orange/50 focus:ring-1 focus:ring-gym-orange/30 transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-300 mb-2">Email</label>
+                    <input
+                      type="email"
+                      required
+                      maxLength={200}
+                      value={form.email}
+                      onChange={handleChange('email')}
+                      placeholder="your@email.com"
                     className="w-full px-4 py-3 rounded-xl bg-gym-black border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-gym-orange/50 focus:ring-1 focus:ring-gym-orange/30 transition-all"
                   />
                 </div>
@@ -117,8 +127,9 @@ export default function Contact() {
                 <label className="block text-sm font-medium text-gray-300 mb-2">Phone</label>
                 <input
                   type="tel"
+                  maxLength={20}
                   value={form.phone}
-                  onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                  onChange={handleChange('phone')}
                   placeholder="+91 98765 43210"
                   className="w-full px-4 py-3 rounded-xl bg-gym-black border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-gym-orange/50 focus:ring-1 focus:ring-gym-orange/30 transition-all"
                 />
@@ -127,8 +138,9 @@ export default function Contact() {
                 <label className="block text-sm font-medium text-gray-300 mb-2">Message</label>
                 <textarea
                   required
+                  maxLength={2000}
                   value={form.message}
-                  onChange={(e) => setForm({ ...form, message: e.target.value })}
+                  onChange={handleChange('message')}
                   placeholder="How can we help you?"
                   rows={4}
                   className="w-full px-4 py-3 rounded-xl bg-gym-black border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-gym-orange/50 focus:ring-1 focus:ring-gym-orange/30 transition-all resize-none"

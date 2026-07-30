@@ -7,7 +7,7 @@ const reasons = [
   { icon: Heart, title: 'Cardio Zone', description: 'Modern cardio machines with individual screens.' },
   { icon: Timer, title: 'Strength Training', description: 'Complete free weights and resistance training.' },
   { icon: Users, title: 'Personal Guidance', description: 'One-on-one attention for faster results.' },
-  { icon: Sparkles, title: 'Clean Environment', description: 'Sanitized equipment and hygenic facilities.' },
+  { icon: Sparkles, title: 'Clean Environment', description: 'Sanitized equipment and hygienic facilities.' },
   { icon: Clock, title: 'Flexible Timings', description: 'Open early morning to late night.' },
 ]
 
