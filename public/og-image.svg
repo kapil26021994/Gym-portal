@@ -1,0 +1,21 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Sunrise Gymnesium</title>
+  <desc id="desc">Premium gym in Indore with orange branding and fitness imagery.</desc>
+  <rect width="1200" height="630" fill="#0f0f0f" />
+  <rect x="36" y="36" width="1128" height="558" rx="32" fill="#171717" stroke="#ff6b00" stroke-width="4" />
+  <circle cx="930" cy="210" r="180" fill="url(#gradient)" opacity="0.26" />
+  <rect x="92" y="176" width="320" height="280" rx="24" fill="#ff6b00" opacity="0.95" />
+  <path d="M142 334c36-70 80-112 136-112s100 42 136 112" stroke="#fff" stroke-width="24" stroke-linecap="round" fill="none" />
+  <path d="M188 242h88" stroke="#fff" stroke-width="24" stroke-linecap="round" />
+  <path d="M188 282h88" stroke="#fff" stroke-width="24" stroke-linecap="round" />
+  <path d="M188 322h48" stroke="#fff" stroke-width="24" stroke-linecap="round" />
+  <text x="470" y="270" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="700">Sunrise Gymnesium</text>
+  <text x="470" y="332" fill="#ff6b00" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="600">Best Gym in Indore</text>
+  <text x="470" y="388" fill="#d9d9d9" font-family="Inter, Arial, sans-serif" font-size="28">Strength training • Weight loss • Personal training</text>
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8c3a" />
+      <stop offset="100%" stop-color="#ff6b00" />
+    </linearGradient>
+  </defs>
+</svg>

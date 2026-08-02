@@ -70,24 +70,44 @@ function App() {
     return () => observer.disconnect()
   }, [loading])
 
+  useEffect(() => {
+    document.title = 'Best Gym in Indore | Sunrise Gymnesium'
+
+    const metaDescription = document.querySelector('meta[name="description"]')
+    if (metaDescription) {
+      metaDescription.setAttribute(
+        'content',
+        'Sunrise Gymnesium is a premium fitness center in Indore offering strength training, weight loss, muscle building, personal training, cardio, and modern gym facilities.'
+      )
+    }
+  }, [])
+
   return (
     <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[1000] focus:rounded-full focus:bg-gym-orange focus:px-4 focus:py-2 focus:text-white"
+      >
+        Skip to main content
+      </a>
       {loading && <LoadingScreen />}
       <div className={`${loading ? 'opacity-0' : 'opacity-100'} transition-opacity duration-500`}>
-        <Navbar />
-        <Hero />
-        <Videos />
-        <About />
-        <WhyChooseUs />
-        <Membership />
-        <Programs />
-        <Trainers />
-        <BMICalculator />
-        <Gallery />
-        <Testimonials />
-        <FAQ />
-        <Contact />
-        <Footer />
+        <main id="main-content">
+          <Navbar />
+          <Hero />
+          <Videos />
+          <About />
+          <WhyChooseUs />
+          <Membership />
+          <Programs />
+          <Trainers />
+          <BMICalculator />
+          <Gallery />
+          <Testimonials />
+          <FAQ />
+          <Contact />
+          <Footer />
+        </main>
       </div>
     </>
   )
