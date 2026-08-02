@@ -89,8 +89,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-base sm:text-lg lg:text-xl text-gray-300 max-w-xl animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-              Start your fitness journey at Sunrise Gymnesium — where expert trainers,
-              premium equipment, and a motivating community help you become your strongest self.
+              Discover the best gym in Indore with expert trainers, premium equipment, and personalized programs for weight loss, muscle gain, strength training, and overall fitness.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
